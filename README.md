@@ -8,7 +8,7 @@ A curated list of streaming websites and their Telegram channels.
 |---:|---|---|---|
 | 1 | [almostott.aethoflix.live](https://almostott.aethoflix.live/) | [t.me/almostott](https://t.me/almostott) | Live TV available |
 | 2 | [aethoflix.live](https://aethoflix.live/) | [t.me/aethosupport](https://t.me/aethosupport) | Live TV available; Virtual theater available |
-| 3 | [bingr.one](https://bingr.one/) | [t.me/bingrone](https://t.me/bingrone) |  |
+| 3 | [bingr.ac](https://bingr.ac/) | [t.me/bingrone](https://t.me/bingrone) |  |
 | 4 | [gaiaflix.xyz](https://gaiaflix.xyz/) | — |  |
 | 5 | [thugtv.online](https://thugtv.online/) | [t.me/thugtvonline](https://t.me/thugtvonline) |  |
 | 6 | [flixeo.tv](https://flixeo.tv/) | — |  |

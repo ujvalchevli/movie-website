@@ -13,7 +13,7 @@ A curated list of streaming websites and their Telegram channels.
 | 5 | [thugtv.cc](https://thugtv.cc/) | [t.me/thugtvonline](https://t.me/thugtvonline) |  |
 | 6 | [flixeo.tv](https://flixeo.tv/) | — |  |
 | 7 | [zxcstream.com](https://zxcstream.com/) | [t.me/+AZZmZ7-_SFsxM2M9](https://t.me/+AZZmZ7-_SFsxM2M9) |  |
-| 8 | [redflix.one](https://redflix.one/) | [t.me/+oVUzXIq2NtpiMGVl](https://t.me/+oVUzXIq2NtpiMGVl) |  |
+| 8 | [redflix.ac](https://redflix.ac/) | [t.me/+oVUzXIq2NtpiMGVl](https://t.me/+oVUzXIq2NtpiMGVl) |  |
 | 9 | [aethoplex.aethoflix.world](https://aethoplex.aethoflix.world/) | — | Live TV available |
 | 10 | [beta.way2movies.live](https://beta.way2movies.live/) | [t.me/Way2MoviesFun](https://t.me/Way2MoviesFun) |  |
 | 11 | [theogpiratebot.online](https://theogpiratebot.online/) | [t.me/+Jlk7wxnZJZtlOTQ1](https://t.me/+Jlk7wxnZJZtlOTQ1) | Live TV available |

@@ -14,12 +14,11 @@ A curated list of streaming websites and their Telegram channels.
 | 6 | [flixeo.tv](https://flixeo.tv/) | — |  |
 | 7 | [zxcstream.com](https://zxcstream.com/) | [t.me/+AZZmZ7-_SFsxM2M9](https://t.me/+AZZmZ7-_SFsxM2M9) |  |
 | 8 | [redflix.ac](https://redflix.ac/) | [t.me/+oVUzXIq2NtpiMGVl](https://t.me/+oVUzXIq2NtpiMGVl) |  |
-| 9 | [aethoplex.aethoflix.world](https://aethoplex.aethoflix.world/) | — | Live TV available |
-| 10 | [beta.way2movies.live](https://beta.way2movies.live/) | [t.me/Way2MoviesFun](https://t.me/Way2MoviesFun) |  |
-| 11 | [theogpiratebot.online](https://theogpiratebot.online/) | [t.me/+Jlk7wxnZJZtlOTQ1](https://t.me/+Jlk7wxnZJZtlOTQ1) | Live TV available |
-| 12 | [m1.multimovies.courses](https://m1.multimovies.courses/) | [telegram.me/+8Is7Ezz56fNkZDZl](https://telegram.me/+8Is7Ezz56fNkZDZl) | [multimovies.wtf](https://multimovies.wtf/) |
-| 13 | [vivarium.su](https://vivarium.su/) | — |  |
-| 14 | [7movies.ac](https://7movies.ac/) | — |  |
+| 9 | [beta.way2movies.live](https://beta.way2movies.live/) | [t.me/Way2MoviesFun](https://t.me/Way2MoviesFun) |  |
+| 10 | [theogpiratebot.online](https://theogpiratebot.online/) | [t.me/+Jlk7wxnZJZtlOTQ1](https://t.me/+Jlk7wxnZJZtlOTQ1) | Live TV available |
+| 11 | [m1.multimovies.courses](https://m1.multimovies.courses/) | [telegram.me/+8Is7Ezz56fNkZDZl](https://telegram.me/+8Is7Ezz56fNkZDZl) | [multimovies.wtf](https://multimovies.wtf/) |
+| 12 | [vivarium.su](https://vivarium.su/) | — |  |
+| 13 | [7movies.ac](https://7movies.ac/) | — |  |
 
 ---
 

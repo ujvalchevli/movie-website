@@ -19,7 +19,7 @@ A curated list of streaming websites and their Telegram channels.
 | 11 | [m1.multimovies.bar](https://m1.multimovies.bar/) | [telegram.me/+8Is7Ezz56fNkZDZl](https://telegram.me/+8Is7Ezz56fNkZDZl) | [multimovies.wtf](https://multimovies.wtf/) |
 | 12 | [vivarium.st](https://vivarium.st/) | — |  |
 | 13 | [7movies.mn](https://7movies.mn/) | — |  |
-
+| 14 | [vegaplay.im](https://vegaplay.im/) | — |  |
 ---
 
 ## Quick notes

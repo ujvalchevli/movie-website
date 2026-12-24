@@ -20,6 +20,7 @@ A curated list of streaming websites and their Telegram channels.
 | 12 | [vivarium.st](https://vivarium.st/) | — |  |
 | 13 | [7movies.mn](https://7movies.mn/) | — |  |
 | 14 | [vegaplay.im](https://vegaplay.im/) | — |  |
+| 15 | [netmirror.gg](https://netmirror.gg/) | [t.me/+7IXoXXOm1JsyZTFl](https://t.me/+7IXoXXOm1JsyZTFl) |  |
 ---
 
 ## Quick notes
